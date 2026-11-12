@@ -95,6 +95,7 @@ Be aware Amazon links are Amazon Affiliate links. If you buy something through t
     - [The Bad Step Down DC/DC Regulator Case](#the-bad-step-down-dcdc-regulator-case)
     - [The Bad Power IC (MP1701) Case](#the-bad-power-ic-mp1701-case)
   - [comma four (C4)](#comma-four-c4)
+    - [The Bad Screen Case (C4)](#the-bad-screen-case-c4)
     - [The Cable Not Plugged In All The Way Case (C4)](#the-cable-not-plugged-in-all-the-way-case-c4)
     - [The Can't Flash With comma's Cable Case (C4)](#the-cant-flash-with-commas-cable-case-c4)
   - [comma chestnut](#comma-chestnut)
@@ -1945,6 +1946,34 @@ It is comma's first major form factor redesign. Instead of a large landscape pho
 * New flexible OBD-C cable.
 * [Different modem](https://discord.com/channels/469524606043160576/1436852432503046294/1456178902224474142)
 * Reduced number of parts for higher reliability.
+
+### The Bad Screen Case (C4)
+
+**Symptoms**:
+
+* The screen is physically damaged.
+* The screen does not show an image, but the device otherwise appears to boot, such as remaining accessible over SSH or playing sounds.
+
+**Resolution**:
+
+_Work in progress. No verified replacement screen or successful C4 screen replacement is documented here yet._
+
+* For a black screen, first rule out [The Cable Not Plugged In All The Way Case (C4)](#the-cable-not-plugged-in-all-the-way-case-c4). A blank screen alone does not establish that the panel is faulty.
+* If the device is under warranty, [contact comma.ai support](https://comma.ai/support) first.
+
+**Potential Replacement Sources (Unverified)**:
+
+The Meizu Pro 7's **rear/secondary** AMOLED display is a sourcing lead. Its resolution is 240 × 536, matching the C4's 536 × 240 when rotated. [Meizu's specifications](https://m.meizu.com/in/pro7/spec/index.html) list a 1.9-inch rear display. This does **not** establish that comma uses the same panel or that a Meizu replacement will work in a C4.
+
+* [Panox Display's 1.91-inch 240 × 536 AMOLED listing](https://www.panoxdisplay.com/amoled/1-91-amoled-display-240x536.html) identifies the offered panel as **ED191AM8M**, with a **RM67162** driver and a MIPI interface, and associates it with the Meizu Pro 7's secondary display. The listing describes the touch panel as customized. C4 compatibility is unverified.
+* Search terms for further investigation: `Meizu Pro 7 rear display`, `Meizu Pro 7 secondary AMOLED`, and `ED191AM8M`. These are research leads, not tested replacement recommendations.
+
+Before treating any candidate as compatible, the C4 panel's markings, flex cable, connector and pinout, supply voltages, dimensions, and touch interface need to be compared, followed by a successful replacement test. Please report any attempted replacement, including the exact part and whether both the image and touch work.
+
+**References**:
+
+* [openpilot enthusiasts Discord discussion with the AI-generated screen-source claim](https://discord.com/channels/771493367246094347/771493367779295304/1570535332942975036). The claim is unverified.
+* [CNX Software's Meizu Pro 7 announcement](https://www.cnx-software.com/2017/07/27/meizu-pro-7-is-a-dual-camera-dual-display-android-smartphone/) provides background on the phone's secondary display, not evidence of C4 compatibility.
 
 ### The Cable Not Plugged In All The Way Case (C4)
 
