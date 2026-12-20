@@ -448,7 +448,7 @@ If you know how, you know how.
 
 **Examples**:
 
-Cases seem to be rare and follow ups haven't been said publiclly. If you have a case that you would like to add, please do so in a pull request or issue.
+Cases seem to be rare and follow ups haven't been said publicly. If you have a case that you would like to add, please do so in a pull request or issue.
 
 * C2
   * [defy's c2](https://discord.com/channels/469524606043160576/954493346250887168/1302031683284893840)
